@@ -1,0 +1,130 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080808;
+    color: white;
+}
+
+.landing {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.background-video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: .35;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        rgba(0,0,0,.85),
+        rgba(25,25,25,.55),
+        rgba(0,0,0,.9)
+    );
+}
+
+.content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 30px;
+}
+
+.logo {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+
+.subtitle {
+    color: #aaa;
+    letter-spacing: 7px;
+    font-size: 11px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(55px, 10vw, 105px);
+    font-weight: 900;
+    letter-spacing: 8px;
+}
+
+h1 span {
+    color: #999;
+}
+
+.description {
+    margin-top: 20px;
+    color: #bbb;
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+.enter-button {
+    margin-top: 50px;
+    display: inline-flex;
+    align-items: center;
+    gap: 30px;
+    padding: 22px 35px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.enter-button:hover {
+    background: #aaa;
+    transform: translateY(-5px);
+}
+
+.enter-button span {
+    font-size: 20px;
+}
+
+.bottom {
+    position: absolute;
+    bottom: 30px;
+    left: 5%;
+    right: 5%;
+    display: flex;
+    justify-content: space-between;
+    color: #888;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+@media(max-width: 600px) {
+    .logo {
+        width: 110px;
+        height: 110px;
+    }
+
+    h1 {
+        letter-spacing: 3px;
+    }
+
+    .description {
+        line-height: 2;
+    }
+}
